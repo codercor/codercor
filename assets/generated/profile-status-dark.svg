@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" role="img" aria-labelledby="profile-status-title profile-status-description">
   <title id="profile-status-title">codercor · GitHub system status</title>
-  <desc id="profile-status-description">codercor&apos;s public GitHub status: 11 years on GitHub, 37 non-fork public repositories, 31 stars, and 23 followers.</desc>
+  <desc id="profile-status-description">codercor&apos;s public GitHub status: 11 years on GitHub, 38 non-fork public repositories, 31 stars, and 23 followers.</desc>
   <defs>
     <clipPath id="language-bar-clip">
       <rect x="24" y="148" width="772" height="8" rx="4" />
@@ -94,7 +94,7 @@
     <g class="reveal delay-2">
       <line x1="208" y1="61" x2="208" y2="116" stroke="#30363d" />
       <text x="220" y="76" class="label">PUBLIC REPOS</text>
-      <text x="220" y="101" class="metric-value">37</text>
+      <text x="220" y="101" class="metric-value">38</text>
       <text x="220" y="114" class="note">NON-FORK REPOS</text>
     </g>
     <g class="reveal delay-3">
@@ -114,16 +114,16 @@
     <g class="reveal delay-3">
       <text x="24" y="139" class="label">LANGUAGE DISTRIBUTION · NON-FORK PUBLIC REPOSITORIES</text>
       <rect x="24" y="148" width="772" height="8" rx="4" fill="#161b22" />
-      <g clip-path="url(#language-bar-clip)"><rect x="24.00" y="148" width="525.39" height="8" fill="#58a6ff" /><rect x="549.39" y="148" width="158.20" height="8" fill="#bc8cff" /><rect x="707.59" y="148" width="46.97" height="8" fill="#3fb950" /><rect x="754.56" y="148" width="26.04" height="8" fill="#d29922" /><rect x="780.60" y="148" width="8.06" height="8" fill="#39c5cf" /></g>
+      <g clip-path="url(#language-bar-clip)"><rect x="24.00" y="148" width="510.61" height="8" fill="#58a6ff" /><rect x="534.61" y="148" width="143.66" height="8" fill="#bc8cff" /><rect x="678.27" y="148" width="58.90" height="8" fill="#3fb950" /><rect x="737.18" y="148" width="37.06" height="8" fill="#d29922" /><rect x="774.24" y="148" width="7.32" height="8" fill="#39c5cf" /></g>
 
         <circle cx="25" cy="174" r="3.5" fill="#58a6ff" />
-        <text x="34" y="178" class="legend">JavaScript 68%</text>
+        <text x="34" y="178" class="legend">JavaScript 66%</text>
         <circle cx="179" cy="174" r="3.5" fill="#bc8cff" />
-        <text x="188" y="178" class="legend">TypeScript 20%</text>
+        <text x="188" y="178" class="legend">TypeScript 19%</text>
         <circle cx="333" cy="174" r="3.5" fill="#3fb950" />
-        <text x="342" y="178" class="legend">CSS 6%</text>
+        <text x="342" y="178" class="legend">CSS 8%</text>
         <circle cx="487" cy="174" r="3.5" fill="#d29922" />
-        <text x="496" y="178" class="legend">HTML 3%</text>
+        <text x="496" y="178" class="legend">HTML 5%</text>
         <circle cx="641" cy="174" r="3.5" fill="#39c5cf" />
         <text x="650" y="178" class="legend">Vue 1%</text>
 
@@ -133,7 +133,7 @@
     <line x1="24" y1="190.5" x2="796" y2="190.5" stroke="#30363d" />
     <text x="24" y="208" class="label">LATEST PUSH</text>
     <circle cx="116" cy="204" r="3" fill="#58a6ff" />
-    <text x="127" y="208" class="latest">personal-website</text>
-    <text x="732" y="208" class="meta">2026-07-31</text>
+    <text x="127" y="208" class="latest">takhrij</text>
+    <text x="732" y="208" class="meta">2026-12-11</text>
   </g>
 </svg>
