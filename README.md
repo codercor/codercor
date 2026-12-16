@@ -1,16 +1,39 @@
 # Mustafa Çor
 
-**Data & AI Engineer · Software Engineer**
+I’m a Data & AI Engineer at Siemens. I build supply chain data products with Snowflake, dbt and SAP IBP, and tools that help engineers review model dependencies and keep documentation up to date.
 
-[Website](https://codercor.com) · [LinkedIn](https://www.linkedin.com/in/codercor) · [Repositories](https://github.com/codercor?tab=repositories)
+[Portfolio](https://codercor.com) · [LinkedIn](https://www.linkedin.com/in/codercor/) · [All repositories](https://github.com/codercor?tab=repositories)
 
-## Featured Open-Source Projects
+## Selected open source
 
-| Project | Stack & Channels | Focus |
-| --- | --- | --- |
-| [**DiffToRule**](https://github.com/codercor/difftorule) | TypeScript · [Live Workbench](https://codercor.github.io/difftorule/) · [`npm difftorule`](https://www.npmjs.com/package/difftorule) · `SKILL.md` | Turn before/after ERP spreadsheet edits into deterministic CTE SQL, counterfactual `Q(x)` clarification, and governed 3-lane AI workflows. |
-| [**takhrij**](https://github.com/codercor/takhrij) | Rust · WASM · [Live Demo](https://codercor.github.io/takhrij/) · [`crates.io`](https://crates.io/crates/takhrij-cli) · 10 MCP Tools · SARIF 2.1.0 · [Chrome](https://chromewebstore.google.com/detail/apabnfahgnlcecdfkbeoblbdobilpmai) / [Edge](https://microsoftedge.microsoft.com/addons/detail/hngknpcokfahbnbbadojnmdeconafeed) | Offline deterministic Rust/WASM citation verifier & LLM hallucination guardrail over 21,218 classical records at `<1 ms` p50. |
-| [**Ollama FLUX.2 Klein Tool**](https://github.com/codercor/ollama-flux2-klein-image-tool) | Python · [Dify Marketplace](https://marketplace.dify.ai/plugin/codercor/ollama_flux2_klein_image_tool) (490 installs) | Local Ollama image-generation tool plugin for Dify agent workflows. |
+### [DiffToRule](https://github.com/codercor/difftorule) · TypeScript
+
+Give it a spreadsheet before and after a manual edit. It finds rules that explain the changes, asks a question when several rules fit, and exports the selected rule as SQL.
+
+In a [BPI 2019 benchmark](https://github.com/codercor/difftorule/blob/e4ac4789a01a7ca9a784a11509275804223fd24a/docs/benchmark-report.md#bpi-2019-perfect-holdout-trap-benchmark), two rules passed the same initial checks. One clarifying question reduced classification errors from 14 to 0 on 275 follow-up rows.
+
+[Try the workbench](https://codercor.github.io/difftorule/) · [Install from npm](https://www.npmjs.com/package/difftorule)
+
+### [Takhrij](https://github.com/codercor/takhrij) · Rust and WebAssembly
+
+Check a quotation against a local collection of Quran and hadith texts. The same engine runs in the browser, in CI and through read-only MCP tools for AI agents. The [test suite](https://github.com/codercor/takhrij/blob/v2.5.0/bench/RESULTS.md) covers missing negations, altered wording and incorrect references.
+
+[Try the verifier](https://codercor.github.io/takhrij/) · [CLI](https://crates.io/crates/takhrij-cli) · [Chrome](https://chromewebstore.google.com/detail/apabnfahgnlcecdfkbeoblbdobilpmai) · [Edge](https://microsoftedge.microsoft.com/addons/detail/hngknpcokfahbnbbadojnmdeconafeed)
+
+### [Ollama image generation for Dify](https://github.com/codercor/ollama-flux2-klein-image-tool) · Python
+
+Generate images with FLUX.2 Klein on your own Ollama server. The plugin returns PNGs, the prompt and the model name to the next step in a Dify workflow.
+
+[Get the plugin on Dify Marketplace](https://marketplace.dify.ai/plugin/codercor/ollama_flux2_klein_image_tool)
+
+## Earlier work
+
+- **[Documentation Q&A](https://github.com/codercor/documentation-with-openai) · April 2023.** A Turkish retrieval-augmented generation prototype that retrieves MDX passages, fits them into a token budget and streams an answer.
+- **[Event photo search](https://github.com/codercor/face-rekognition-album) · 2022.** A first-place PROCENGA project that used Amazon Rekognition to help participants find their photos in an event album.
+- **[Selami](https://github.com/codercor/Selami) · 2019.** A Turkish voice assistant for Windows with spoken translation, web search and desktop commands.
+
+<details>
+<summary>GitHub activity</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/profile-status-dark.svg">
@@ -18,10 +41,10 @@
   <img width="100%" alt="Live public GitHub engineering metrics for Mustafa Çor" src="./assets/generated/profile-status-light.svg">
 </picture>
 
-`TypeScript` · `JavaScript` · `Python` · `SQL` · `Node.js` · `PostgreSQL` · `Snowflake` · `dbt` · `Docker` · `AWS`
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/contribution-snake-dark.svg">
   <source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="./assets/generated/contribution-snake-light.svg">
   <img width="100%" alt="Animated GitHub contribution history" src="./assets/generated/contribution-snake-light.svg">
 </picture>
+
+</details>
