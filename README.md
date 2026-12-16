@@ -1,39 +1,33 @@
 # Mustafa Çor
 
-I’m a Data & AI Engineer at Siemens. I build supply chain data products with Snowflake, dbt and SAP IBP, and tools that help engineers review model dependencies and keep documentation up to date.
+**Data & AI Engineer at Siemens** · [Portfolio](https://codercor.com) · [LinkedIn](https://www.linkedin.com/in/codercor/)
 
-[Portfolio](https://codercor.com) · [LinkedIn](https://www.linkedin.com/in/codercor/) · [All repositories](https://github.com/codercor?tab=repositories)
+I build supply chain data products with SAP IBP, Snowflake and dbt. I also build tools for reviewing model dependencies and keeping technical documentation in sync with the code.
 
-## Selected open source
+## Selected projects
 
 ### [DiffToRule](https://github.com/codercor/difftorule) · TypeScript
 
-Give it a spreadsheet before and after a manual edit. It finds rules that explain the changes, asks a question when several rules fit, and exports the selected rule as SQL.
+Which rule explains a spreadsheet edit? In one example, two rules matched all 59 training days and all 31 days in March. Over the next 275 days, one made 14 mistakes. DiffToRule finds a row where the rules disagree so an analyst can choose between them before exporting SQL.
 
-In a [BPI 2019 benchmark](https://github.com/codercor/difftorule/blob/e4ac4789a01a7ca9a784a11509275804223fd24a/docs/benchmark-report.md#bpi-2019-perfect-holdout-trap-benchmark), two rules passed the same initial checks. One clarifying question reduced classification errors from 14 to 0 on 275 follow-up rows.
+The example uses daily counts from BPI Challenge 2019 with an illustrative flag. A separate [local model comparison](https://github.com/codercor/difftorule/blob/main/docs/benchmark-report.md#three-arm-model-comparison) shows how an extractor missed a supplier shortfall despite quoting the right note.
 
-[Try the workbench](https://codercor.github.io/difftorule/) · [Install from npm](https://www.npmjs.com/package/difftorule)
+[Try the calendar](https://codercor.github.io/difftorule/) · [Run the CLI](https://www.npmjs.com/package/difftorule) · [Inspect the rules and results](https://github.com/codercor/difftorule/blob/main/docs/benchmark-report.md#bpi-challenge-2019-rule-comparison)
 
 ### [Takhrij](https://github.com/codercor/takhrij) · Rust and WebAssembly
 
-Check a quotation against a local collection of Quran and hadith texts. The same engine runs in the browser, in CI and through read-only MCP tools for AI agents. The [test suite](https://github.com/codercor/takhrij/blob/v2.5.0/bench/RESULTS.md) covers missing negations, altered wording and incorrect references.
+I built an offline verifier for Quran and hadith quotations. It checks wording and references against local texts, including cases where a missing negation changes the meaning. The same engine runs in a browser, in CI and through read-only MCP tools.
 
-[Try the verifier](https://codercor.github.io/takhrij/) · [CLI](https://crates.io/crates/takhrij-cli) · [Chrome](https://chromewebstore.google.com/detail/apabnfahgnlcecdfkbeoblbdobilpmai) · [Edge](https://microsoftedge.microsoft.com/addons/detail/hngknpcokfahbnbbadojnmdeconafeed)
+[Try the verifier](https://codercor.github.io/takhrij/) · [Test cases](https://github.com/codercor/takhrij/blob/v2.5.0/bench/RESULTS.md) · [CLI](https://crates.io/crates/takhrij-cli) · [Chrome](https://chromewebstore.google.com/detail/apabnfahgnlcecdfkbeoblbdobilpmai) · [Edge](https://microsoftedge.microsoft.com/addons/detail/hngknpcokfahbnbbadojnmdeconafeed)
 
-### [Ollama image generation for Dify](https://github.com/codercor/ollama-flux2-klein-image-tool) · Python
+## More work
 
-Generate images with FLUX.2 Klein on your own Ollama server. The plugin returns PNGs, the prompt and the model name to the next step in a Dify workflow.
+- **[SQL Practice Lab](https://github.com/codercor/sql-practice-lab)** runs a PostgreSQL retail dataset in Docker. It checks 58 query results automatically and includes 12 exercises for manual review.
+- **[Documentation Q&A](https://github.com/codercor/documentation-with-openai)** is a Turkish RAG prototype I built in April 2023. It retrieves MDX passages, fits them into a token budget and streams an answer.
+- **[Ollama image generation for Dify](https://github.com/codercor/ollama-flux2-klein-image-tool)** runs FLUX.2 Klein on a user-managed Ollama server and returns PNGs and model metadata to the next workflow step. [Dify Marketplace](https://marketplace.dify.ai/plugin/codercor/ollama_flux2_klein_image_tool)
+- **[Event photo search](https://github.com/codercor/face-rekognition-album)** used Amazon Rekognition to help participants find their photos in an event album. The project won first place at PROCENGA in 2022.
 
-[Get the plugin on Dify Marketplace](https://marketplace.dify.ai/plugin/codercor/ollama_flux2_klein_image_tool)
-
-### [SQL Practice Lab](https://github.com/codercor/sql-practice-lab) · PostgreSQL and TypeScript
-
-Explore a retail dataset locally in Docker. The lab checks the results of 58 queries automatically and includes 12 exercises for manual review, from transactions to query plans.
-
-## Earlier work
-
-- **[Documentation Q&A](https://github.com/codercor/documentation-with-openai) · April 2023.** A Turkish retrieval-augmented generation prototype that retrieves MDX passages, fits them into a token budget and streams an answer.
-- **[Event photo search](https://github.com/codercor/face-rekognition-album) · 2022.** A first-place PROCENGA project that used Amazon Rekognition to help participants find their photos in an event album.
+[Browse all repositories](https://github.com/codercor?tab=repositories)
 
 <details>
 <summary>GitHub activity</summary>
