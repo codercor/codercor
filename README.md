@@ -26,11 +26,14 @@ Generate images with FLUX.2 Klein on your own Ollama server. The plugin returns 
 
 [Get the plugin on Dify Marketplace](https://marketplace.dify.ai/plugin/codercor/ollama_flux2_klein_image_tool)
 
+### [SQL Practice Lab](https://github.com/codercor/sql-practice-lab) · PostgreSQL and TypeScript
+
+Explore a retail dataset locally in Docker. The lab checks the results of 58 queries automatically and includes 12 exercises for manual review, from transactions to query plans.
+
 ## Earlier work
 
 - **[Documentation Q&A](https://github.com/codercor/documentation-with-openai) · April 2023.** A Turkish retrieval-augmented generation prototype that retrieves MDX passages, fits them into a token budget and streams an answer.
 - **[Event photo search](https://github.com/codercor/face-rekognition-album) · 2022.** A first-place PROCENGA project that used Amazon Rekognition to help participants find their photos in an event album.
-- **[Selami](https://github.com/codercor/Selami) · 2019.** A Turkish voice assistant for Windows with spoken translation, web search and desktop commands.
 
 <details>
 <summary>GitHub activity</summary>
