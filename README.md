@@ -2,9 +2,17 @@
 
 **Data & AI Engineer at Siemens** · [Portfolio](https://codercor.com) · [LinkedIn](https://www.linkedin.com/in/codercor/)
 
-I build supply chain data products with SAP IBP, Snowflake and dbt. I also build tools for reviewing model dependencies and keeping technical documentation in sync with the code.
+At Siemens, I build supply chain data products with Snowflake, dbt and SAP IBP. I also build tools that help engineers review model dependencies and AI-drafted documentation changes.
+
+My open-source projects explore how to test AI outputs and decide when a person needs to review them.
 
 ## Selected projects
+
+### [pruf](https://github.com/codercor/pruf) · Rust
+
+A model can return perfectly valid JSON and still mark an outage as a routine ticket. I built pruf to test both the response format and the decision. It runs a subset of Promptfoo YAML against OpenAI, Anthropic or Ollama and produces JUnit results for CI and a standalone HTML report for reviewers.
+
+[Download a release](https://github.com/codercor/pruf/releases/latest) · [Try the Ollama example](https://github.com/codercor/pruf/tree/main/examples/quickstart) · [See the benchmark](https://github.com/codercor/pruf#benchmark)
 
 ### [DiffToRule](https://github.com/codercor/difftorule) · TypeScript
 
